@@ -11,7 +11,7 @@
 Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레이할 수 있는 무료 HTML5 게임 모음입니다.
 회원가입도, 설치도, 로딩 대기도 없습니다. 출퇴근길·쉬는 시간·잠깐의 여유에 딱 맞는 짧고 중독성 있는 게임들로 구성되어 있습니다.
 
-## 🕹️ 게임 목록 (14종)
+## 🕹️ 게임 목록 (15종)
 
 | 게임 | 장르 | 플레이 |
 |---|---|---|
@@ -29,6 +29,7 @@ Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레�
 | 🎤 비트박스 마스터 | 리듬 | [플레이](https://mindweaver74.github.io/beatbox) |
 | 🔢 숫자 합치기 | 퍼즐 | [플레이](https://mindweaver74.github.io/puzzle2048) |
 | 🕴️ 하늘 위로! | 점프 | [플레이](https://mindweaver74.github.io/jumpman) |
+| 🟦 블록 블라스트 | 블록 퍼즐 | [플레이](https://mindweaver74.github.io/blockblast) |
 
 ## 🛠️ 도구
 
