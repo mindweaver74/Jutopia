@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-  <meta name="description" content="Jutopia — 설치 없이 브라우저에서 바로 즐기는 무료 HTML5 캐주얼 게임 플랫폼. 총 16개 게임 무료 플레이!">
+  <meta name="description" content="Jutopia — 설치 없이 브라우저에서 바로 즐기는 무료 HTML5 캐주얼 게임 플랫폼. 총 17개 게임 무료 플레이!">
   <meta property="og:title" content="🎮 Jutopia — 무료 캐주얼 게임 플랫폼">
-  <meta property="og:description" content="설치 없이 바로 플레이! 슈팅·리듬·무한런·기억력 등 16개 HTML5 캐주얼 게임을 무료로 즐기세요.">
+  <meta property="og:description" content="설치 없이 바로 플레이! 슈팅·리듬·무한런·기억력 등 17개 HTML5 캐주얼 게임을 무료로 즐기세요.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mindweaver74.github.io/Jutopia">
   <meta property="og:site_name" content="Jutopia Games">
@@ -185,6 +185,7 @@ html, body {
 .card:nth-child(14){animation-delay:.42s}
 .card:nth-child(15){animation-delay:.45s}
 .card:nth-child(16){animation-delay:.48s}
+.card:nth-child(17){animation-delay:.51s}
 .card:nth-child(11){animation-delay:.55s}
 
 /* ── 콘텐츠 섹션 CSS ── */
@@ -332,7 +333,7 @@ html, body {
 <div id="header">
   <div id="header-title">🎮 Jutopia</div>
   <div id="header-sub">언제 어디서나 즐기는 캐주얼 게임 모음</div>
-  <div id="game-count">총 16개 게임</div>
+  <div id="game-count">총 17개 게임</div>
 </div>
 
 <div id="grid">
@@ -683,6 +684,25 @@ html, body {
   </div>
 </a>
 
+  <!-- 17. 컬러 플로우 -->
+  <a class="card card-new"
+     href="https://mindweaver74.github.io/flowcolor"
+     style="--card-grad:linear-gradient(145deg,#0a001a,#1a0030,#0d0020);--glow:rgba(155,89,182,0.5);--badge-bg:rgba(155,89,182,0.12);--badge-color:#9b59b6;">
+  <div class="card-bg"></div>
+  <div class="card-glow"></div>
+  <div class="card-inner">
+    <div class="card-top">
+      <span class="card-badge">퍼즐</span>
+      <span class="card-new-tag">NEW</span>
+    </div>
+    <span class="card-emoji">🎨</span>
+    <div class="card-bottom">
+      <div class="card-name">컬러 플로우</div>
+      <div class="card-desc">같은 색을 이어 격자를 꽉 채우면 클리어!</div>
+    </div>
+  </div>
+</a>
+
 </div>
 
 
@@ -794,6 +814,18 @@ html, body {
         <div class="genre-icon">🐸</div>
         <h3>어드벤처 · 캐주얼</h3>
         <p>개구리 건너기처럼 클래식 게임을 재해석한 어드벤처 게임도 있습니다. 너구리 뿡뿡이의 헬리콥터 스타일 플레이까지, 누구나 쉽게 즐길 수 있는 캐주얼 게임들입니다.</p>
+      </div>
+      <div class="detail-item">
+        <span class="detail-icon">🎨</span>
+        <div>
+          <h3>컬러 플로우 — 색깔 채우기 퍼즐</h3>
+          <p>같은 색 점 두 개를 선으로 이어 격자를 빈칸 없이 꽉 채우면 클리어되는 힐링 퍼즐 게임입니다. 5×5부터 8×8까지 8개 스테이지가 준비되어 있으며, 색이 늘어날수록 경로를 신중하게 계획해야 합니다. 단순해 보이지만 선이 구석까지 돌아가야 모든 칸을 채울 수 있어 생각보다 전략이 필요합니다. 막히면 힌트 버튼으로 3칸씩 도움을 받을 수 있습니다.</p>
+          <button class="guide-toggle" onclick="void(0)"><span class="gt-txt">공략 보기</span> <span class="arr">▼</span></button>
+          <div class="guide-body">
+            <p>컬러 플로우는 같은 색 점을 선으로 이어 격자 전체를 빈칸 없이 채우는 퍼즐 게임입니다. 선은 가로·세로로만 이동 가능하며, 선끼리 교차할 수 없습니다. 연결만 하면 끝이 아니라 모든 칸을 꽉 채워야 클리어됩니다.</p>
+            <p><strong>가장 중요한 원칙은 직선으로 잇지 않는 것입니다.</strong> 대부분의 경로는 구석까지 일부러 돌아가야 모든 칸을 채울 수 있습니다. 색이 적고 경로가 짧아 보이는 색부터 먼저 연결하면 나머지 칸 계획이 훨씬 쉬워집니다. 선을 잘못 그었다면 해당 선 위에서 다시 드래그하면 잘라낼 수 있으니 두려워하지 말고 여러 번 시도하세요. 막히면 💡 힌트 버튼으로 3칸씩 정답 경로를 확인할 수 있습니다.</p>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -1055,7 +1087,7 @@ html, body {
       </div>
       <div class="faq-item">
         <h3>Q. 새로운 게임은 언제 추가되나요?</h3>
-        <p>Jutopia는 지속적으로 새로운 게임을 추가하고 있습니다. 현재 총 16개 게임이 서비스 중이며, 앞으로도 다양한 장르의 캐주얼 게임이 추가될 예정입니다.</p>
+        <p>Jutopia는 지속적으로 새로운 게임을 추가하고 있습니다. 현재 총 17개 게임이 서비스 중이며, 앞으로도 다양한 장르의 캐주얼 게임이 추가될 예정입니다.</p>
       </div>
     </div>
   </section>
