@@ -40,7 +40,7 @@ Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레�
 | 도구 | 설명 | 사용 |
 |---|---|---|
 | 🔮 운세가 궁금하지? | 생년월일로 보는 오늘의 운세 + 행운의 로또 번호 | [사용하기](https://mindweaver74.github.io/fortune) |
-| 🌤️ 오늘 뭐 먹지? | 현재 날씨 기반 메뉴 추천 — 더운 날엔 냉면, 비 오는 날엔 파전! | [사용하기](https://mindweaver74.github.io/weather-menu) |
+| 🌤️🔮 오늘 뭐 먹지? | 날씨 + 운세(음력 지원) 통합 메뉴 추천 | [사용하기](https://mindweaver74.github.io/weather-menu) |
 
 ## 🎯 특징
 
