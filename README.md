@@ -4,14 +4,12 @@
 
 **▶ 바로 플레이: https://mindweaver74.github.io/Jutopia/**
 
-<br>
-
 ## ✨ 소개
 
 Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레이할 수 있는 무료 HTML5 게임 모음입니다.
 회원가입도, 설치도, 로딩 대기도 없습니다. 출퇴근길·쉬는 시간·잠깐의 여유에 딱 맞는 짧고 중독성 있는 게임들로 구성되어 있습니다.
 
-## 🕹️ 게임 목록 (17종)
+## 🕹️ 게임 목록 (18종)
 
 | 게임 | 장르 | 플레이 |
 |---|---|---|
@@ -32,6 +30,7 @@ Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레�
 | 🟦 블록 블라스트 | 블록 퍼즐 | [플레이](https://mindweaver74.github.io/blockblast) |
 | 🐍 뱀 키우기 | 스네이크 | [플레이](https://mindweaver74.github.io/snake) |
 | 🎨 컬러 플로우 | 색깔 채우기 퍼즐 | [플레이](https://mindweaver74.github.io/flowcolor) |
+| 🔴 숫자 하나 굴리기 **(NEW)** | 원버튼 아케이드 | [플레이](https://mindweaver74.github.io/number-roll) |
 
 ## 🛠️ 도구
 
@@ -42,6 +41,7 @@ Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레�
 | 🔮 운세가 궁금하지? | 생년월일로 보는 오늘의 운세 + 행운의 로또 번호 | [사용하기](https://mindweaver74.github.io/fortune) |
 | 🌤️🔮 오늘 뭐 먹지? | 날씨 + 운세(음력 지원) 통합 메뉴 추천 | [사용하기](https://mindweaver74.github.io/weather-menu) |
 | 📈🔮 오늘의 투자 운세 | 실시간 지수 + 운세로 보는 오늘의 투자 스탠스 | [사용하기](https://mindweaver74.github.io/invest-fortune) |
+| 🍖🗺️ 회식 깨동여지도 | 회사 동료 추천 맛집 인터랙티브 지도 | [사용하기](https://mindweaver74.github.io/gaedong-map) |
 
 ## 🎯 특징
 
