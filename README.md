@@ -41,7 +41,7 @@ Jutopia는 스마트폰·태블릿·PC 어디서든 터치 한 번으로 플레�
 | 🔮 운세가 궁금하지? | 생년월일로 보는 오늘의 운세 + 행운의 로또 번호 | [사용하기](https://mindweaver74.github.io/fortune) |
 | 🌤️🔮 오늘 뭐 먹지? | 날씨 + 운세(음력 지원) 통합 메뉴 추천 | [사용하기](https://mindweaver74.github.io/weather-menu) |
 | 📈🔮 오늘의 투자 운세 | 실시간 지수 + 운세로 보는 오늘의 투자 스탠스 | [사용하기](https://mindweaver74.github.io/invest-fortune) |
-| 🍖🗺️ 회식 깨동여지도 | 회사 동료 추천 맛집 인터랙티브 지도 | [사용하기](https://mindweaver74.github.io/gaedong-map) |
+| 🍖🗺️ 회식 깨동여지도 | 회사 동료 추천 맛집 인터랙티브 지도 | [사용하기](https://mindweaver74.github.io/delicious-map/) |
 
 ## 🎯 특징
 
