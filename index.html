@@ -2,9 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8">
-  <meta name="description" content="Jutopia — 설치 없이 브라우저에서 바로 즐기는 무료 HTML5 캐주얼 게임 플랫폼. 총 19개 게임 무료 플레이!">
+  <meta name="description" content="Jutopia — 설치 없이 브라우저에서 바로 즐기는 무료 HTML5 캐주얼 게임 플랫폼. 총 20개 게임 무료 플레이!">
   <meta property="og:title" content="🎮 Jutopia — 무료 캐주얼 게임 플랫폼">
-  <meta property="og:description" content="설치 없이 바로 플레이! 슈팅·리듬·무한런·기억력 등 19개 HTML5 캐주얼 게임을 무료로 즐기세요.">
+  <meta property="og:description" content="설치 없이 바로 플레이! 슈팅·리듬·무한런·기억력 등 20개 HTML5 캐주얼 게임을 무료로 즐기세요.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://mindweaver74.github.io/Jutopia">
   <meta property="og:site_name" content="Jutopia Games">
@@ -188,6 +188,7 @@ html, body {
 .card:nth-child(17){animation-delay:.51s}
 .card:nth-child(18){animation-delay:.55s}
 .card:nth-child(19){animation-delay:.59s}
+.card:nth-child(20){animation-delay:.63s}
 
 /* ── 콘텐츠 섹션 CSS ── */
 #content-wrap {
@@ -334,7 +335,7 @@ html, body {
 <div id="header">
   <div id="header-title">🎮 Jutopia</div>
   <div id="header-sub">언제 어디서나 즐기는 캐주얼 게임 모음</div>
-  <div id="game-count">총 19개 게임</div>
+  <div id="game-count">총 20개 게임</div>
 </div>
 
 <div id="grid">
@@ -742,6 +743,25 @@ html, body {
   </div>
 </a>
 
+  <!-- 20. 블록 빼내기 -->
+  <a class="card card-new"
+     href="https://mindweaver74.github.io/block-slide"
+     style="--card-grad:linear-gradient(145deg,#1f1000,#301a00,#1a0d00);--glow:rgba(255,159,67,0.45);--badge-bg:rgba(255,159,67,0.12);--badge-color:#ffb066;">
+  <div class="card-bg"></div>
+  <div class="card-glow"></div>
+  <div class="card-inner">
+    <div class="card-top">
+      <span class="card-badge">블록 밀기 퍼즐</span>
+      <span class="card-new-tag">NEW</span>
+    </div>
+    <span class="card-emoji">🟧</span>
+    <div class="card-bottom">
+      <div class="card-name">블록 빼내기</div>
+      <div class="card-desc">블록을 밀어 문 밖으로!<br>시간 안에 판을 비워라</div>
+    </div>
+  </div>
+</a>
+
 </div>
 
 
@@ -1132,6 +1152,19 @@ html, body {
           </div>
         </div>
       </div>
+      <div class="detail-item">
+        <span class="detail-icon">🟧</span>
+        <div>
+          <h3>블록 빼내기 — 블록 밀기 퍼즐</h3>
+          <p>색깔 블록을 끌어서 판 가장자리의 같은 색 문으로 밀어내는 시간제한 퍼즐입니다. 블록은 자기 방향(가로 또는 세로)으로만 움직이고, 다른 블록에 막혀 있으면 먼저 길을 터야 합니다. 제한 시간 안에 모든 블록을 내보내면 클리어이고, 남은 시간에 따라 별 1~3개를 받습니다. 스테이지가 올라가면 움직이지 않는 회색 벽 블록과, 다른 블록이 숫자만큼 빠져나가야 풀리는 숫자 블록이 등장합니다.</p>
+
+          <button class="guide-toggle" onclick="void(0)"><span class="gt-txt">공략 보기</span> <span class="arr">▼</span></button>
+          <div class="guide-body">
+            <p>블록 빼내기는 블록을 문 쪽으로 반 칸 이상 밀고 손을 떼면 자동으로 끝까지 빠져나가는 퍼즐입니다. 첫 블록을 잡는 순간 타이머가 시작되고, 시간이 0이 되면 실패입니다.</p>
+<p><strong>먼저 문 앞이 비어 있는 블록을 찾고, 막혀 있는 블록은 무엇이 막고 있는지 거꾸로 따라가 보세요.</strong> 같은 색 문이 달린 줄에서만 블록이 나갈 수 있고, 반대편에 다른 색 문이 달려 있기도 하니 색을 꼭 확인하세요. 숫자 블록은 다른 블록이 그 숫자만큼 빠져나가야 움직일 수 있으므로 순서를 미리 계산해 두면 시간을 아낄 수 있습니다. 막혔을 때는 되돌리기(횟수 제한 없음)와 힌트(스테이지당 2회)를 활용하고, 2초 안에 연속으로 제거하면 콤보 보너스가 쌓입니다.</p>
+          </div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -1190,7 +1223,7 @@ html, body {
       </div>
       <div class="faq-item">
         <h3>Q. 새로운 게임은 언제 추가되나요?</h3>
-        <p>Jutopia는 지속적으로 새로운 게임을 추가하고 있습니다. 현재 총 19개 게임이 서비스 중이며, 앞으로도 다양한 장르의 캐주얼 게임이 추가될 예정입니다.</p>
+        <p>Jutopia는 지속적으로 새로운 게임을 추가하고 있습니다. 현재 총 20개 게임이 서비스 중이며, 앞으로도 다양한 장르의 캐주얼 게임이 추가될 예정입니다.</p>
       </div>
     </div>
   </section>
